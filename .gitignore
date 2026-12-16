@@ -1,0 +1,39 @@
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Build, binários e artefatos do .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.*proj.user
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+*.nupkg
+*.snk
+
+# Pastas ocultas do Visual Studio e VS Code
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Volumes locais do Docker (caso existam na pasta)
+pgdata/
+postgres-data/
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
